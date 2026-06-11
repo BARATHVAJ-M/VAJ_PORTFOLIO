@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Initialize all modules
-    initParticles();
+    // initParticles();
     initNavigation();
     initTypingEffect();
     initSkillBars();
