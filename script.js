@@ -421,3 +421,28 @@ if (lazyImages.length > 0) {
 // Console easter egg
 console.log('%c Welcome to Barathvaj\'s Portfolio! 🚀', 'color: #c77dff; font-size: 20px; font-weight: bold;');
 console.log('%c Built with ❤️ and lots of code', 'color: #ffd700; font-size: 14px;');
+
+// Modal Logic
+function openModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if(modal) {
+        modal.classList.add('show');
+        document.body.style.overflow = 'hidden'; // Prevent scrolling
+    }
+}
+
+function closeModal(modalId) {
+    const modal = document.getElementById(modalId);
+    if(modal) {
+        modal.classList.remove('show');
+        document.body.style.overflow = 'auto'; // Restore scrolling
+    }
+}
+
+// Close modal when clicking outside of it
+window.onclick = function(event) {
+    if (event.target.classList.contains('modal')) {
+        event.target.classList.remove('show');
+        document.body.style.overflow = 'auto';
+    }
+}
