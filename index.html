@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&family=Caveat:wght@700&display=swap"
         rel="stylesheet">
 
     <!-- Font Awesome -->
@@ -24,6 +24,15 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <link rel="stylesheet" href="styles.css">
+    
+    <style>
+        .logo-text {
+            font-family: 'Caveat', cursive !important;
+            font-style: italic;
+            font-size: 2.8rem !important;
+            text-transform: none !important;
+        }
+    </style>
 </head>
 
 <body>
@@ -38,7 +47,7 @@
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="#home" class="nav-logo">
-                <span class="logo-text">BM</span>
+                <span class="logo-text">BV</span>
             </a>
             <div class="nav-menu" id="nav-menu">
                 <a href="#home" class="nav-link active">Home</a>
@@ -200,6 +209,19 @@
                         </div>
                         <h3 class="timeline-title">Higher Secondary Education</h3>
                         <h4 class="timeline-subtitle">Sri Sarada Vidyalaya Matric Higher Secondary School</h4>
+                        <div class="score-display">
+                            <div class="score-circle">
+                                <svg viewBox="0 0 100 100">
+                                    <circle class="score-bg" cx="50" cy="50" r="45"></circle>
+                                    <circle class="score-progress" cx="50" cy="50" r="45" data-score="82.3"></circle>
+                                </svg>
+                                <div class="score-text">
+                                    <span class="score-value">494</span>
+                                    <span class="score-total">/600</span>
+                                </div>
+                            </div>
+                            <span class="score-label">12th Mark</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -213,10 +235,45 @@
                 <span class="title-icon"><i class="fas fa-cogs"></i></span>
                 Skills
             </h2>
-            <div class="skills-grid-modern">
-                <!-- Languages -->
-                <div class="skill-category-card glass-card" data-aos="fade-up" data-aos-delay="100">
-                    <h3><i class="fas fa-code"></i> Languages</h3>
+
+            <div class="skills-category" data-aos="fade-up" data-aos-delay="100" style="margin-bottom: 40px;">
+                <h3 class="category-title">
+                    <i class="fas fa-heart"></i>
+                    Soft Skills
+                </h3>
+                <div class="soft-skills-grid">
+                    <div class="soft-skill-card glass-card">
+                        <div class="skill-icon-wrap"><i class="fas fa-users"></i></div>
+                        <span>Teamwork</span>
+                    </div>
+                    <div class="soft-skill-card glass-card">
+                        <div class="skill-icon-wrap"><i class="fas fa-clock"></i></div>
+                        <span>Time Management</span>
+                    </div>
+                    <div class="soft-skill-card glass-card">
+                        <div class="skill-icon-wrap"><i class="fas fa-crown"></i></div>
+                        <span>Leadership</span>
+                    </div>
+                    <div class="soft-skill-card glass-card">
+                        <div class="skill-icon-wrap"><i class="fas fa-briefcase"></i></div>
+                        <span>Work Ethic</span>
+                    </div>
+                    <div class="soft-skill-card glass-card">
+                        <div class="skill-icon-wrap"><i class="fas fa-puzzle-piece"></i></div>
+                        <span>Problem Solving</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-category" data-aos="fade-up" data-aos-delay="100">
+                <h3 class="category-title" style="margin-bottom: 20px;">
+                    <i class="fas fa-laptop-code"></i>
+                    Tech Skills
+                </h3>
+                <div class="skills-grid-modern">
+                    <!-- Languages -->
+                    <div class="skill-category-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                        <h3><i class="fas fa-code"></i> Languages</h3>
                     <ul class="skill-list">
                         <li><i class="fab fa-python"></i> Python</li>
                         <li><i class="fab fa-java"></i> Java</li>
@@ -241,6 +298,7 @@
                         <li><i class="fas fa-sitemap"></i> SQLAlchemy & ORM</li>
                         <li><i class="fas fa-network-wired"></i> REST APIs</li>
                     </ul>
+                </div>
                 </div>
             </div>
         </div>
@@ -307,6 +365,58 @@
                             <span class="tag">Flutter</span>
                             <span class="tag">Node.js</span>
                             <span class="tag">REST API</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restore Old Project 5 -->
+                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="500" onclick="openModal('modal-bus')">
+                    <div class="project-icon"><i class="fas fa-bus"></i></div>
+                    <div class="project-content">
+                        <h3 class="project-title">Live Tracking for Government Bus</h3>
+                        <p class="project-description">Real-time bus tracking system enabling passengers to track government buses and plan their journeys efficiently.</p>
+                        <div class="project-tags">
+                            <span class="tag">GPS Tracking</span>
+                            <span class="tag">IoT</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restore Old Project 6 -->
+                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="600" onclick="openModal('modal-iot')">
+                    <div class="project-icon"><i class="fas fa-trash-alt"></i></div>
+                    <div class="project-content">
+                        <h3 class="project-title">IoT Smart Dustbin</h3>
+                        <p class="project-description">Smart waste management solution using IoT sensors to monitor fill levels and optimize waste collection routes.</p>
+                        <div class="project-tags">
+                            <span class="tag">IoT</span>
+                            <span class="tag">Hardware</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restore Old Project 7 -->
+                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="700" onclick="openModal('modal-trip')">
+                    <div class="project-icon"><i class="fas fa-plane"></i></div>
+                    <div class="project-content">
+                        <h3 class="project-title">AI Trip Package Booking Website</h3>
+                        <p class="project-description">Intelligent travel booking platform with OTP verification and email updates for seamless trip planning experience.</p>
+                        <div class="project-tags">
+                            <span class="tag">AI</span>
+                            <span class="tag">Full Stack</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Restore Old Project 8 -->
+                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="800" onclick="openModal('modal-pm')">
+                    <div class="project-icon"><i class="fas fa-tasks"></i></div>
+                    <div class="project-content">
+                        <h3 class="project-title">Project Management App</h3>
+                        <p class="project-description">Comprehensive project management application developed during internship for tracking tasks, deadlines, and collaboration.</p>
+                        <div class="project-tags">
+                            <span class="tag">React.js</span>
+                            <span class="tag">Management</span>
                         </div>
                     </div>
                 </div>
@@ -382,6 +492,43 @@
         </div>
     </div>
 
+    <!-- Modals for Old Projects -->
+    <div id="modal-bus" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-modal" onclick="closeModal('modal-bus')">&times;</span>
+            <h2 class="modal-title">Live Tracking for Government Bus</h2>
+            <p class="modal-description">A real-time bus tracking system that enables passengers to track government buses and plan their journeys efficiently using GPS mapping technology.</p>
+            <a href="https://github.com/BARATHVAJ-M" target="_blank" class="btn btn-primary modal-btn">Visit GitHub</a>
+        </div>
+    </div>
+
+    <div id="modal-iot" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-modal" onclick="closeModal('modal-iot')">&times;</span>
+            <h2 class="modal-title">IoT Smart Dustbin</h2>
+            <p class="modal-description">An intelligent waste management solution utilizing IoT sensors. It monitors fill levels automatically and helps optimize waste collection routes.</p>
+            <a href="https://github.com/BARATHVAJ-M" target="_blank" class="btn btn-primary modal-btn">Visit GitHub</a>
+        </div>
+    </div>
+
+    <div id="modal-trip" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-modal" onclick="closeModal('modal-trip')">&times;</span>
+            <h2 class="modal-title">AI Trip Package Booking Website</h2>
+            <p class="modal-description">An intelligent travel booking platform featuring OTP verification, secure authentication, and seamless email updates for trip planning.</p>
+            <a href="https://github.com/BARATHVAJ-M/TripperAI" target="_blank" class="btn btn-primary modal-btn">View Repository</a>
+        </div>
+    </div>
+
+    <div id="modal-pm" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-modal" onclick="closeModal('modal-pm')">&times;</span>
+            <h2 class="modal-title">Project Management App</h2>
+            <p class="modal-description">A comprehensive project management dashboard application developed during my internship for tracking tasks, deadlines, and team collaboration effectively.</p>
+            <a href="https://github.com/BARATHVAJ-M/team-dashboard" target="_blank" class="btn btn-primary modal-btn">View Repository</a>
+        </div>
+    </div>
+
     <!-- Certifications Section -->
     <section id="certifications" class="section certifications">
         <div class="container">
@@ -452,13 +599,20 @@
                     </div>
                 </div>
                 <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="achievement-icon internship"><i class="fab fa-ibm"></i></div>
+                    <div class="achievement-content">
+                        <h3>IBM Naan Mudhalvan Intern (Completed)</h3>
+                        <p>Successfully completed an extensive application development internship specializing in dashboard & bug module engineering.</p>
+                    </div>
+                </div>
+                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="400">
                     <div class="achievement-icon coding"><i class="fas fa-terminal"></i></div>
                     <div class="achievement-content">
                         <h3>Code Hunt & Reverse Coding</h3>
                         <p>Demonstrated strong algorithmic and problem-solving skills at inter-college technical symposiums.</p>
                     </div>
                 </div>
-                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="500">
                     <div class="achievement-icon coordinator"><i class="fas fa-users-cog"></i></div>
                     <div class="achievement-content">
                         <h3>Event Coordinator - REVOITZ (2025, 2026)</h3>
@@ -477,7 +631,19 @@
                 Club Activities
             </h2>
             <div class="clubs-grid">
+                
                 <div class="club-card glass-card" data-aos="zoom-in-up" data-aos-delay="100">
+                    <div class="club-logo"><i class="fas fa-infinity"></i></div>
+                    <div class="club-info">
+                        <h3 class="club-name">INFINIX CLUB</h3>
+                        <span class="club-role">Member</span>
+                    </div>
+                    <div class="club-activities">
+                        <p>Explored technology and innovation through collaborative projects. I truly enjoyed expanding my technical horizons with peers in this community.</p>
+                    </div>
+                </div>
+
+                <div class="club-card glass-card" data-aos="zoom-in-up" data-aos-delay="200">
                     <div class="club-logo"><i class="fas fa-hand-holding-heart"></i></div>
                     <div class="club-info">
                         <h3 class="club-name">YUVA CLUB</h3>
@@ -488,7 +654,7 @@
                     </div>
                 </div>
 
-                <div class="club-card glass-card featured" data-aos="zoom-in-up" data-aos-delay="200">
+                <div class="club-card glass-card featured" data-aos="zoom-in-up" data-aos-delay="300">
                     <div class="club-badge"><i class="fas fa-star"></i></div>
                     <div class="club-logo"><i class="fas fa-rotate"></i></div>
                     <div class="club-info">
@@ -540,7 +706,7 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-logo">
-                    <span class="logo-text">BM</span>
+                    <span class="logo-text">BV</span>
                     <p>Barathvaj M</p>
                 </div>
                 <div class="footer-links">
