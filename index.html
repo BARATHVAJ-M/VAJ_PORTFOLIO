@@ -5,17 +5,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Portfolio of Barathvaj M - Final-year Information Technology Student at Jeppiaar Engineering College">
-    <meta name="keywords" content="Barathvaj, Portfolio, IT Student, Web Developer, Python, Java, React, Node">
+        content="Portfolio of Barathvaj M — Final-year Information Technology Student at Jeppiaar Engineering College, Chennai">
+    <meta name="keywords" content="Barathvaj M, Portfolio, IT Student, Software Developer, Python, Java, React, Node">
     <meta name="author" content="Barathvaj M">
-    <title>Barathvaj M | Portfolio</title>
+    <title>Barathvaj M — Portfolio</title>
 
-    <!-- Google Fonts -->
+    <!-- Google Fonts: Clean Geometric Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&family=Caveat:wght@700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -24,25 +22,9 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
     <link rel="stylesheet" href="styles.css">
-    
-    <style>
-        .logo-text {
-            font-family: 'Caveat', cursive !important;
-            font-style: italic;
-            font-size: 2.8rem !important;
-            text-transform: none !important;
-        }
-    </style>
 </head>
 
 <body>
-    <!-- Animated Background -->
-    <div class="bg-animation">
-        <div class="stars"></div>
-        <div class="stars2"></div>
-        <div class="stars3"></div>
-    </div>
-
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
@@ -50,650 +32,632 @@
                 <span class="logo-text">BV</span>
             </a>
             <div class="nav-menu" id="nav-menu">
-                <a href="#home" class="nav-link active">Home</a>
                 <a href="#about" class="nav-link">About</a>
-                <a href="#education" class="nav-link">Education</a>
                 <a href="#skills" class="nav-link">Skills</a>
+                <a href="#experience" class="nav-link">Experience</a>
                 <a href="#projects" class="nav-link">Projects</a>
                 <a href="#certifications" class="nav-link">Certifications</a>
                 <a href="#achievements" class="nav-link">Achievements</a>
                 <a href="#clubs" class="nav-link">Clubs</a>
+                <a href="#education" class="nav-link">Academic</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </div>
-            <div class="nav-toggle" id="nav-toggle">
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
                 <span></span>
                 <span></span>
-                <span></span>
-            </div>
+            </button>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <div class="hero-image" data-aos="zoom-in" data-aos-duration="1000">
+    <header id="home" class="hero" data-bg-icons="fas fa-terminal,fas fa-code,fas fa-microchip,fas fa-layer-group,fas fa-cube" data-bot="space">
+        <div class="container hero-container">
+            <div class="hero-image" data-aos="fade-up">
                 <img src="vaj_image.jpeg" alt="Barathvaj M" class="profile-img">
             </div>
-            <div class="hero-text" data-aos="fade-up" data-aos-delay="300">
-                <p class="hero-greeting">Hello, I'm</p>
-                <h1 class="hero-name">
-                    <span class="name-text">BARATHVAJ M</span>
-                </h1>
-                <p class="hero-quote">
-                    "I don't follow the usual path. I question, create, and build — turning ideas into simple solutions for real-world problems. Innovation with purpose, creativity, and peace."
-                </p>
-                <p class="hero-description">
-                    Final-year B.Tech IT student at JEC Chennai
+            <div class="hero-text" data-aos="fade-up" data-aos-delay="100">
+                <p class="hero-eyebrow"><i class="fas fa-microchip"></i> Final-Year B.Tech IT · Jeppiaar Engineering College, Chennai</p>
+                <h1 class="hero-name">Barathvaj M.</h1>
+                <p class="hero-manifesto">Question. Simplify. Build.</p>
+                <div class="hero-tech-strip">
+                    <span><i class="fas fa-terminal"></i> Systems</span>
+                    <span class="strip-dot">·</span>
+                    <span><i class="fas fa-layer-group"></i> Full-Stack</span>
+                    <span class="strip-dot">·</span>
+                    <span><i class="fas fa-database"></i> Data &amp; ORM</span>
+                    <span class="strip-dot">·</span>
+                    <span><i class="fas fa-diagram-project"></i> Architecture</span>
+                </div>
+                <p class="hero-subtitle">
+                    Information Technology student focused on full-stack web development, database architecture, and scalable backend systems. I enjoy turning complex ideas into clean, reliable software built from first principles.
                 </p>
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">
-                        <span>View Projects</span>
-                        <i class="fas fa-folder-open"></i>
-                    </a>
-                    <a href="#contact" class="btn btn-secondary">
-                        <span>Get In Touch</span>
-                        <i class="fas fa-arrow-right"></i>
-                    </a>
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact</a>
                 </div>
                 <div class="social-links">
-                    <a href="mailto:barathvaj2517@gmail.com" class="social-link" title="Email">
+                    <a href="mailto:barathvaj2517@gmail.com" class="social-link" title="Email" aria-label="Email">
                         <i class="fas fa-envelope"></i>
                     </a>
                     <a href="https://www.linkedin.com/in/vajbarath/" class="social-link" title="LinkedIn"
-                        target="_blank">
+                        target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                         <i class="fab fa-linkedin-in"></i>
                     </a>
-                    <a href="https://github.com/BARATHVAJ-M" class="social-link" title="GitHub" target="_blank">
+                    <a href="https://github.com/BARATHVAJ-M" class="social-link" title="GitHub"
+                        target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                         <i class="fab fa-github"></i>
                     </a>
                 </div>
             </div>
         </div>
-        <div class="scroll-indicator">
-            <div class="mouse">
-                <div class="wheel"></div>
-            </div>
-            <span>Scroll Down</span>
-        </div>
-    </section>
+    </header>
 
-    <!-- About Section -->
-    <section id="about" class="section about">
+    <!-- 1. About Me (1 Horizontal Card + 2 Cards Below) -->
+    <section id="about" class="section" data-bg-icons="fas fa-lightbulb,fas fa-compass,fas fa-code,fas fa-quote-left,fas fa-brain" data-bot="thinker">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <span class="title-icon"><i class="fas fa-user"></i></span>
-                About Me
-            </h2>
-            <div class="about-content">
-                <div class="about-text" data-aos="fade-right" data-aos-delay="200">
-                    <div class="profile-card glass-card">
-                        <div class="card-header">
-                            <i class="fas fa-quote-left quote-icon"></i>
-                        </div>
-                        <p class="about-description">
-                            I am a final-year B.Tech IT student profoundly passionate about engineering creative, scalable, and impactful technology solutions. With a strong foundation in Python, Java, Object-Oriented Programming, Data Structures, and Database Management, I thrive in architecting robust backend systems. My practical expertise spans modern frameworks including React.js, Node.js, Express.js, and MongoDB. I am highly adaptable, driven by complex problem-solving, and relentlessly focused on transforming innovative ideas into functional, real-world products.
-                        </p>
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label"><i class="fas fa-terminal"></i> 01 / About Me</span>
+                <h2 class="section-title">Think simple. Build real.</h2>
+            </div>
+
+            <div class="about-layout">
+                <!-- Horizontal Full-Width Card -->
+                <div class="card about-summary-card" data-aos="fade-up" data-aos-delay="50">
+                    <span class="card-tag">Profile &amp; Engineering Approach</span>
+                    <p class="about-paragraph">
+                        I am a final-year B.Tech Information Technology student with hands-on experience in Python, Java, JavaScript, React.js, Node.js, SQL, and MongoDB. I learn by building and prefer understanding how systems work under the hood rather than just using tools at the surface. Driven by simplicity and clean architecture, I focus on engineering scalable backend services, REST APIs, and practical real-world applications.
+                    </p>
+                </div>
+
+                <!-- 2 Cards Underneath -->
+                <div class="about-bottom-grid">
+                    <div class="card about-focus-card" data-aos="fade-up" data-aos-delay="100">
+                        <h3 class="card-heading">Core Focus</h3>
+                        <ul class="hot-points">
+                            <li>
+                                <span class="point-title">Backend &amp; Full-Stack</span>
+                                <span class="point-meta">Python, Java, React.js, Node.js, Express.js, MySQL &amp; MongoDB</span>
+                            </li>
+                            <li>
+                                <span class="point-title">Systems Mindset</span>
+                                <span class="point-meta">Internal mechanics · ORM wrappers · Clean REST architecture</span>
+                            </li>
+                            <li>
+                                <span class="point-title">Hands-On Track Record</span>
+                                <span class="point-meta">2 Software Internships · Smart India Hackathon Participant</span>
+                            </li>
+                        </ul>
                     </div>
 
-                    <div class="inspiration-card glass-card mt-4" style="margin-top: 2rem;">
-                        <h3 class="inspiration-title">My Inspiration</h3>
-                        <div class="inspiration-content">
+                    <div class="card inspiration-card" data-aos="fade-up" data-aos-delay="150">
+                        <span class="card-tag">Inspiration</span>
+                        <div class="inspiration-body">
                             <img src="steve.jpg" alt="Steve Jobs" class="steve-img">
                             <div class="inspiration-quote">
                                 <p>"The people who are crazy enough to think they can change the world, are the ones who do."</p>
-                                <span>- Steve Jobs</span>
+                                <span>— Steve Jobs</span>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="about-info" data-aos="fade-left" data-aos-delay="400">
-                    <div class="info-cards">
-                        <div class="info-card glass-card">
-                            <i class="fas fa-laptop-code"></i>
-                            <h3>HOGC Intern</h3>
-                            <p>Library Development Team</p>
-                        </div>
-                        <div class="info-card glass-card">
-                            <i class="fas fa-briefcase"></i>
-                            <h3>Adroit Technology Intern</h3>
-                            <p>React Application Development (Completed)</p>
-                        </div>
-                        <div class="info-card glass-card">
-                            <i class="fas fa-trophy"></i>
-                            <h3>Smart India Hackathon</h3>
-                            <p>Participant (2024, 2025, 2026)</p>
-                        </div>
-                        <div class="info-card glass-card">
-                            <i class="fas fa-palette"></i>
-                            <h3>Associate Creative Head</h3>
-                            <p>Rotaract Club (2025 - 2026)</p>
-                        </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Skills (Old 2x2 Card Format with Complete Resume Skills & Tech Icons) -->
+    <section id="skills" class="section" data-bg-icons="fab fa-python,fab fa-java,fab fa-js,fab fa-react,fab fa-node-js,fas fa-database" data-bot="code">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label"><i class="fas fa-microchip"></i> 02 / Skills</span>
+                <h2 class="section-title">Technical arsenal.</h2>
+            </div>
+
+            <div class="skills-bento">
+                <div class="card skill-card" data-aos="fade-up" data-aos-delay="50">
+                    <h3 class="card-heading"><i class="fas fa-code"></i> Languages</h3>
+                    <div class="pill-group">
+                        <span class="pill"><i class="fab fa-python"></i> Python</span>
+                        <span class="pill"><i class="fab fa-java"></i> Java</span>
+                        <span class="pill"><i class="fab fa-js"></i> JavaScript</span>
+                        <span class="pill"><i class="fas fa-table"></i> SQL</span>
+                    </div>
+                </div>
+
+                <div class="card skill-card" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="card-heading"><i class="fas fa-server"></i> Web &amp; Backend</h3>
+                    <div class="pill-group">
+                        <span class="pill"><i class="fab fa-react"></i> React.js</span>
+                        <span class="pill"><i class="fab fa-node-js"></i> Node.js</span>
+                        <span class="pill"><i class="fas fa-bolt"></i> Express.js</span>
+                        <span class="pill"><i class="fas fa-network-wired"></i> REST APIs</span>
+                        <span class="pill"><i class="fas fa-layer-group"></i> Backend Architecture</span>
+                    </div>
+                </div>
+
+                <div class="card skill-card" data-aos="fade-up" data-aos-delay="150">
+                    <h3 class="card-heading"><i class="fas fa-database"></i> Database &amp; ORM</h3>
+                    <div class="pill-group">
+                        <span class="pill"><i class="fas fa-database"></i> MySQL</span>
+                        <span class="pill"><i class="fas fa-leaf"></i> MongoDB</span>
+                        <span class="pill"><i class="fas fa-sitemap"></i> SQLAlchemy</span>
+                    </div>
+                </div>
+
+                <div class="card skill-card" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="card-heading"><i class="fas fa-cubes"></i> Core Concepts</h3>
+                    <div class="pill-group">
+                        <span class="pill"><i class="fas fa-cubes"></i> Object-Oriented Programming (OOP)</span>
+                        <span class="pill"><i class="fas fa-code-branch"></i> Data Structures &amp; Algorithms</span>
+                        <span class="pill"><i class="fas fa-hard-drive"></i> DBMS</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education" class="section education">
+    <!-- 3. Experience (HOGC + AdroIT Technologies / Naan Mudhalvan) -->
+    <section id="experience" class="section" data-bg-icons="fas fa-briefcase,fas fa-cogs,fas fa-code-branch,fas fa-server,fas fa-sitemap" data-bot="builder">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <span class="title-icon"><i class="fas fa-graduation-cap"></i></span>
-                Education
-            </h2>
-            <div class="timeline">
-                <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
-                    <div class="timeline-dot">
-                        <i class="fas fa-university"></i>
-                    </div>
-                    <div class="timeline-content glass-card">
-                        <div class="timeline-header">
-                            <span class="timeline-date">2023 - 2027</span>
-                            <span class="timeline-badge">Final Year</span>
-                        </div>
-                        <h3 class="timeline-title">B.Tech Information Technology</h3>
-                        <h4 class="timeline-subtitle">Jeppiaar Engineering College</h4>
-                        <p class="timeline-description">
-                            Currently in my 4th (Final) year, mastering scalable software architecture, modern web technologies, and database engineering.
-                        </p>
-                    </div>
-                </div>
-                <div class="timeline-item" data-aos="fade-up" data-aos-delay="400">
-                    <div class="timeline-dot">
-                        <i class="fas fa-school"></i>
-                    </div>
-                    <div class="timeline-content glass-card">
-                        <div class="timeline-header">
-                            <span class="timeline-date">2023</span>
-                            <span class="timeline-badge completed">Completed</span>
-                        </div>
-                        <h3 class="timeline-title">Higher Secondary Education</h3>
-                        <h4 class="timeline-subtitle">Sri Sarada Vidyalaya Matric Higher Secondary School</h4>
-                        <div class="score-display">
-                            <div class="score-circle">
-                                <svg viewBox="0 0 100 100">
-                                    <circle class="score-bg" cx="50" cy="50" r="45"></circle>
-                                    <circle class="score-progress" cx="50" cy="50" r="45" data-score="82.3"></circle>
-                                </svg>
-                                <div class="score-text">
-                                    <span class="score-value">494</span>
-                                    <span class="score-total">/600</span>
-                                </div>
-                            </div>
-                            <span class="score-label">12th Mark</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="section skills">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <span class="title-icon"><i class="fas fa-cogs"></i></span>
-                Skills
-            </h2>
-
-            <div class="skills-category" data-aos="fade-up" data-aos-delay="100" style="margin-bottom: 40px;">
-                <h3 class="category-title">
-                    <i class="fas fa-heart"></i>
-                    Soft Skills
-                </h3>
-                <div class="soft-skills-grid">
-                    <div class="soft-skill-card glass-card">
-                        <div class="skill-icon-wrap"><i class="fas fa-users"></i></div>
-                        <span>Teamwork</span>
-                    </div>
-                    <div class="soft-skill-card glass-card">
-                        <div class="skill-icon-wrap"><i class="fas fa-clock"></i></div>
-                        <span>Time Management</span>
-                    </div>
-                    <div class="soft-skill-card glass-card">
-                        <div class="skill-icon-wrap"><i class="fas fa-crown"></i></div>
-                        <span>Leadership</span>
-                    </div>
-                    <div class="soft-skill-card glass-card">
-                        <div class="skill-icon-wrap"><i class="fas fa-briefcase"></i></div>
-                        <span>Work Ethic</span>
-                    </div>
-                    <div class="soft-skill-card glass-card">
-                        <div class="skill-icon-wrap"><i class="fas fa-puzzle-piece"></i></div>
-                        <span>Problem Solving</span>
-                    </div>
-                </div>
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label"><i class="fas fa-briefcase"></i> 03 / Experience</span>
+                <h2 class="section-title">Hands-on engineering.</h2>
             </div>
 
-            <div class="skills-category" data-aos="fade-up" data-aos-delay="100">
-                <h3 class="category-title" style="margin-bottom: 20px;">
-                    <i class="fas fa-laptop-code"></i>
-                    Tech Skills
-                </h3>
-                <div class="skills-grid-modern">
-                    <!-- Languages -->
-                    <div class="skill-category-card glass-card" data-aos="fade-up" data-aos-delay="100">
-                        <h3><i class="fas fa-code"></i> Languages</h3>
-                    <ul class="skill-list">
-                        <li><i class="fab fa-python"></i> Python</li>
-                        <li><i class="fab fa-java"></i> Java</li>
-                        <li><i class="fab fa-js-square"></i> JavaScript</li>
+            <div class="experience-grid two-col">
+                <div class="card exp-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="card-top">
+                        <span class="status-badge">Jan 2026 – Present</span>
+                        <span class="exp-org">HOGC</span>
+                    </div>
+                    <h3 class="exp-role">Library Developer Intern</h3>
+                    <ul class="bullet-points">
+                        <li>Architected 3 core Python framework components for internal library systems, increasing data processing throughput by 25%.</li>
+                        <li>Engineered a custom Object-Relational Mapping (ORM) wrapper, reducing database query latency by 30% and standardizing data access layers.</li>
                     </ul>
                 </div>
-                <!-- Web & Backend -->
-                <div class="skill-category-card glass-card" data-aos="fade-up" data-aos-delay="200">
-                    <h3><i class="fas fa-server"></i> Web & Backend</h3>
-                    <ul class="skill-list">
-                        <li><i class="fab fa-node-js"></i> Node.js</li>
-                        <li><i class="fas fa-cogs"></i> Express.js</li>
-                        <li><i class="fab fa-react"></i> React.js</li>
+
+                <div class="card exp-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-top">
+                        <span class="status-badge muted">May 2025 – Aug 2025</span>
+                        <span class="exp-org">AdroIT Technologies (Naan Mudhalvan)</span>
+                    </div>
+                    <h3 class="exp-role">React Developer Intern</h3>
+                    <ul class="bullet-points">
+                        <li>Developed 5 React.js interactive modules for a Project Management Application, decreasing task completion time by 20%.</li>
+                        <li>Resolved 15 critical functional defects in dashboard and bug report modules, decreasing user-reported software bugs by 30%.</li>
                     </ul>
                 </div>
-                <!-- Data & Architecture -->
-                <div class="skill-category-card glass-card" data-aos="fade-up" data-aos-delay="300">
-                    <h3><i class="fas fa-database"></i> Data & Architecture</h3>
-                    <ul class="skill-list">
-                        <li><i class="fas fa-table"></i> SQL</li>
-                        <li><i class="fas fa-leaf"></i> MongoDB</li>
-                        <li><i class="fas fa-sitemap"></i> SQLAlchemy & ORM</li>
-                        <li><i class="fas fa-network-wired"></i> REST APIs</li>
-                    </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Projects (9 Projects + Big Quote on Hobby & Interest) -->
+    <section id="projects" class="section" data-bg-icons="fas fa-cube,fas fa-robot,fas fa-seedling,fas fa-scale-balanced,fas fa-shield-halved,fas fa-plane" data-bot="rover">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label"><i class="fas fa-diagram-project"></i> 04 / Projects</span>
+                <h2 class="section-title">Things I've built.</h2>
+            </div>
+
+            <div class="projects-grid three-col">
+                <!-- 1. Eunice -->
+                <div class="card project-card" data-aos="fade-up" data-aos-delay="50" onclick="openModal('modal-eunice')">
+                    <div class="project-top">
+                        <i class="fas fa-robot project-icon"></i>
+                        <span class="project-arrow">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3 class="project-title">Eunice</h3>
+                    <p class="project-summary">
+                        An autonomous personal AI assistant running completely offline on Android via Termux. Powered by a local Qwen LLM, RAG memory, and SQLite to run 150+ task agents with complete privacy.
+                    </p>
+                    <div class="pill-group compact">
+                        <span class="pill">Local LLM</span>
+                        <span class="pill">Python</span>
+                        <span class="pill">SQLite</span>
+                    </div>
                 </div>
+
+                <!-- 2. SpatialOS -->
+                <div class="card project-card" data-aos="fade-up" data-aos-delay="100" onclick="openModal('modal-spatialos')">
+                    <div class="project-top">
+                        <i class="fas fa-cube project-icon"></i>
+                        <span class="project-arrow">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3 class="project-title">SpatialOS</h3>
+                    <p class="project-summary">
+                        An augmented reality operating system with a Next.js control plane to deploy micro-apps into physical space. Its NestJS and PostgreSQL backend handles 100 concurrent spatial updates at sub-second latency.
+                    </p>
+                    <div class="pill-group compact">
+                        <span class="pill">Next.js</span>
+                        <span class="pill">NestJS</span>
+                        <span class="pill">Flutter</span>
+                        <span class="pill">PostgreSQL</span>
+                    </div>
+                </div>
+
+                <!-- 3. FARMII -->
+                <div class="card project-card" data-aos="fade-up" data-aos-delay="150" onclick="openModal('modal-farmii')">
+                    <div class="project-top">
+                        <i class="fas fa-seedling project-icon"></i>
+                        <span class="project-arrow">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3 class="project-title">FARMII</h3>
+                    <p class="project-summary">
+                        A full-stack agriculture supply chain platform built for SIH 2024 connecting farmers directly with 50 local distribution hubs. Integrates GPS pickup tracking and dual-inventory management, cutting logistics overhead by 15%.
+                    </p>
+                    <div class="pill-group compact">
+                        <span class="pill">React.js</span>
+                        <span class="pill">Node.js</span>
+                        <span class="pill">MongoDB</span>
+                    </div>
+                </div>
+
+                <!-- 4. Legal AI Analyser -->
+                <div class="card project-card" data-aos="fade-up" data-aos-delay="50" onclick="openModal('modal-legal')">
+                    <div class="project-top">
+                        <i class="fas fa-scale-balanced project-icon"></i>
+                        <span class="project-arrow">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3 class="project-title">Legal AI Analyser</h3>
+                    <p class="project-summary">
+                        An enterprise-grade platform powered by a decoupled FastAPI and React architecture across 8 legal comprehension microservices. Combines SQLAlchemy, Object Storage, and Qdrant Vector RAG to simplify contracts, flag risks, and translate legalese.
+                    </p>
+                    <div class="pill-group compact">
+                        <span class="pill">FastAPI</span>
+                        <span class="pill">React</span>
+                        <span class="pill">SQLAlchemy</span>
+                        <span class="pill">Qdrant</span>
+                    </div>
+                </div>
+
+                <!-- 5. Anomalix -->
+                <div class="card project-card" data-aos="fade-up" data-aos-delay="100" onclick="openModal('modal-anomalix')">
+                    <div class="project-top">
+                        <i class="fas fa-shield-halved project-icon"></i>
+                        <span class="project-arrow">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3 class="project-title">Anomalix</h3>
+                    <p class="project-summary">
+                        A banking-grade enterprise credit card fraud detection platform powered by a pre-trained CatBoost model and FastAPI/Uvicorn. Scores spatial-temporal risk in milliseconds with JWT lockout, IP audit trails, CSV batch processing, and PDF/Excel reports.
+                    </p>
+                    <div class="pill-group compact">
+                        <span class="pill">FastAPI</span>
+                        <span class="pill">CatBoost</span>
+                        <span class="pill">JWT &amp; bcrypt</span>
+                    </div>
+                </div>
+
+                <!-- 6. Project Management System -->
+                <div class="card project-card" data-aos="fade-up" data-aos-delay="150" onclick="openModal('modal-pm')">
+                    <div class="project-top">
+                        <i class="fas fa-tasks project-icon"></i>
+                        <span class="project-arrow">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3 class="project-title">Project Management System</h3>
+                    <p class="project-summary">
+                        A collaborative team dashboard and bug-tracking application engineered during my AdroIT Technologies internship. Streamlined workflows with React.js and Tailwind CSS, improving issue-tracking efficiency by 35%.
+                    </p>
+                    <div class="pill-group compact">
+                        <span class="pill">React.js</span>
+                        <span class="pill">Node.js</span>
+                        <span class="pill">Tailwind CSS</span>
+                    </div>
+                </div>
+
+                <!-- 7. Homelab (Phone into Server) -->
+                <div class="card project-card" data-aos="fade-up" data-aos-delay="50" onclick="openModal('modal-homelab')">
+                    <div class="project-top">
+                        <i class="fas fa-server project-icon"></i>
+                        <span class="project-arrow">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3 class="project-title">Homelab — Phone to Server</h3>
+                    <p class="project-summary">
+                        An ongoing personal infrastructure build transforming a standard smartphone into an always-on 24/7 Linux server. Engineered to host lightweight services and execute continuous user-defined background automation tasks.
+                    </p>
+                    <div class="pill-group compact">
+                        <span class="pill">Linux</span>
+                        <span class="pill">Automation</span>
+                        <span class="pill">In Progress</span>
+                    </div>
+                </div>
+
+                <!-- 8. Tripper AI -->
+                <div class="card project-card" data-aos="fade-up" data-aos-delay="100" onclick="openModal('modal-trip')">
+                    <div class="project-top">
+                        <i class="fas fa-plane project-icon"></i>
+                        <span class="project-arrow">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3 class="project-title">Tripper AI</h3>
+                    <p class="project-summary">
+                        A full-stack travel and trip package booking web application built for smooth end-to-end itinerary reservations. Features secure authentication, OTP verification, and automated email notification workflows.
+                    </p>
+                    <div class="pill-group compact">
+                        <span class="pill">Full Stack</span>
+                        <span class="pill">OTP Auth</span>
+                        <span class="pill">AI</span>
+                    </div>
+                </div>
+
+                <!-- 9. HireLink -->
+                <div class="card project-card" data-aos="fade-up" data-aos-delay="150" onclick="openModal('modal-hirelink')">
+                    <div class="project-top">
+                        <i class="fas fa-users-cog project-icon"></i>
+                        <span class="project-arrow">Details <i class="fas fa-arrow-up-right-from-square"></i></span>
+                    </div>
+                    <h3 class="project-title">HireLink</h3>
+                    <p class="project-summary">
+                        A dual-sided marketplace connecting blue-collar workers directly with nearby local employers in real time. Built with Flutter MVVM architecture, a Clean Architecture Node.js backend, and MongoDB geospatial matching.
+                    </p>
+                    <div class="pill-group compact">
+                        <span class="pill">Flutter</span>
+                        <span class="pill">Node.js</span>
+                        <span class="pill">MongoDB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Big Hobby & Interest Pull Quote -->
+            <div class="card hobby-quote-card" data-aos="fade-up">
+                <span class="card-tag">Why I Build</span>
+                <blockquote class="hobby-quote">
+                    "I don't build only for assignments or checkboxes — every one of these projects grew out of pure hobby, curiosity, and genuine interest in turning ideas into simple, working systems."
+                </blockquote>
+            </div>
+
+            <div class="github-cta" data-aos="fade-up">
+                <a href="https://github.com/BARATHVAJ-M" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                    <i class="fab fa-github"></i> Explore all repositories on GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Showcase Modal -->
+    <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+        <div class="modal-content modal-showcase">
+            <button class="close-modal" onclick="closeProjectModal()" aria-label="Close">&times;</button>
+            <div class="modal-header-block">
+                <span class="modal-eyebrow" id="modal-project-meta"></span>
+                <h2 id="modal-project-title" class="modal-title"></h2>
+            </div>
+
+            <div class="modal-sections">
+                <div class="modal-block">
+                    <h3 class="modal-block-title"><i class="fas fa-circle-exclamation"></i> Problems</h3>
+                    <p id="modal-project-problem" class="modal-block-text"></p>
+                </div>
+
+                <div class="modal-block">
+                    <h3 class="modal-block-title"><i class="fas fa-check-circle"></i> What Project Solves</h3>
+                    <p id="modal-project-solution" class="modal-block-text"></p>
+                </div>
+
+                <div class="modal-block modal-block-full">
+                    <h3 class="modal-block-title"><i class="fas fa-diagram-project"></i> Architecture &amp; Dataflow Diagram</h3>
+                    <div id="modal-project-dataflow" class="arch-diagram"></div>
+                </div>
+
+                <div class="modal-block modal-block-full">
+                    <h3 class="modal-block-title"><i class="fas fa-layer-group"></i> Tech Stacks</h3>
+                    <div id="modal-project-tech" class="pill-group"></div>
+                </div>
+            </div>
+
+            <div class="modal-footer-actions">
+                <a id="modal-project-link" href="https://github.com/BARATHVAJ-M" target="_blank" rel="noopener noreferrer" class="btn btn-primary modal-btn">
+                    <i class="fab fa-github"></i> <span id="modal-project-link-label">View Repository</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. Certifications (From Resume) -->
+    <section id="certifications" class="section" data-bg-icons="fas fa-certificate,fas fa-award,fas fa-check-double,fas fa-stamp,fas fa-shield" data-bot="verifier">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label"><i class="fas fa-certificate"></i> 05 / Certifications</span>
+                <h2 class="section-title">Verified credentials.</h2>
+            </div>
+
+            <div class="cert-grid">
+                <div class="card cert-card" data-aos="fade-up" data-aos-delay="50">
+                    <span class="cert-issuer">Infosys Springboard</span>
+                    <h3 class="cert-title">Scala Programming Specialization</h3>
+                    <p class="cert-focus">Functional &amp; JVM programming foundations.</p>
+                </div>
+
+                <div class="card cert-card" data-aos="fade-up" data-aos-delay="100">
+                    <span class="cert-issuer">Infosys Springboard</span>
+                    <h3 class="cert-title">Big Data 301</h3>
+                    <p class="cert-focus">Advanced Data Processing &amp; distributed workflows.</p>
+                </div>
+
+                <div class="card cert-card" data-aos="fade-up" data-aos-delay="150">
+                    <span class="cert-issuer">TCS iON Career Edge</span>
+                    <h3 class="cert-title">Young Professional</h3>
+                    <p class="cert-focus">Professional Communication and Workplace Readiness.</p>
+                </div>
+
+                <div class="card cert-card" data-aos="fade-up" data-aos-delay="50">
+                    <span class="cert-issuer">AdroIT Technologies</span>
+                    <h3 class="cert-title">React Application Development</h3>
+                    <p class="cert-focus">Internship Certification for production React modules.</p>
+                </div>
+
+                <div class="card cert-card" data-aos="fade-up" data-aos-delay="100">
+                    <span class="cert-issuer">CodeBind Technologies</span>
+                    <h3 class="cert-title">Web Development Course</h3>
+                    <p class="cert-focus">Comprehensive full-stack web engineering.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section projects">
+    <!-- 6. Achievements (From Resume) -->
+    <section id="achievements" class="section" data-bg-icons="fas fa-trophy,fas fa-medal,fas fa-bolt,fas fa-star,fas fa-flag" data-bot="champion">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <span class="title-icon"><i class="fas fa-project-diagram"></i></span>
-                Projects
-            </h2>
-            <div class="projects-grid">
-                
-                <!-- Project 1 -->
-                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="100" onclick="openModal('modal-spatialos')">
-                    <div class="project-icon"><i class="fas fa-cube"></i></div>
-                    <div class="project-content">
-                        <h3 class="project-title">SpatialOS</h3>
-                        <p class="project-description">An advanced AR operating system built to map, augment, and interface with physical reality.</p>
-                        <div class="project-tags">
-                            <span class="tag">Next.js</span>
-                            <span class="tag">NestJS</span>
-                            <span class="tag">Flutter</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="200" onclick="openModal('modal-eunice')">
-                    <div class="project-icon"><i class="fas fa-robot"></i></div>
-                    <div class="project-content">
-                        <h3 class="project-title">Eunice</h3>
-                        <p class="project-description">A privacy-first local AI personal assistant executing complex tasks natively on Android via Termux.</p>
-                        <div class="project-tags">
-                            <span class="tag">Local LLM</span>
-                            <span class="tag">Python</span>
-                            <span class="tag">SQLite</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="300" onclick="openModal('modal-farmii')">
-                    <div class="project-icon"><i class="fas fa-seedling"></i></div>
-                    <div class="project-content">
-                        <h3 class="project-title">FARMII</h3>
-                        <p class="project-description">A smart hub-and-spoke agriculture supply chain platform to eliminate middlemen and empower farmers.</p>
-                        <div class="project-tags">
-                            <span class="tag">React.js</span>
-                            <span class="tag">Node.js</span>
-                            <span class="tag">MongoDB</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 4 -->
-                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="400" onclick="openModal('modal-hirelink')">
-                    <div class="project-icon"><i class="fas fa-users-cog"></i></div>
-                    <div class="project-content">
-                        <h3 class="project-title">HireLink</h3>
-                        <p class="project-description">An enterprise-grade, dual-sided marketplace platform connecting blue-collar workers with local employers.</p>
-                        <div class="project-tags">
-                            <span class="tag">Flutter</span>
-                            <span class="tag">Node.js</span>
-                            <span class="tag">REST API</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Restore Old Project 5 -->
-                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="500" onclick="openModal('modal-bus')">
-                    <div class="project-icon"><i class="fas fa-bus"></i></div>
-                    <div class="project-content">
-                        <h3 class="project-title">Live Tracking for Government Bus</h3>
-                        <p class="project-description">Real-time bus tracking system enabling passengers to track government buses and plan their journeys efficiently.</p>
-                        <div class="project-tags">
-                            <span class="tag">GPS Tracking</span>
-                            <span class="tag">IoT</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Restore Old Project 6 -->
-                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="600" onclick="openModal('modal-iot')">
-                    <div class="project-icon"><i class="fas fa-trash-alt"></i></div>
-                    <div class="project-content">
-                        <h3 class="project-title">IoT Smart Dustbin</h3>
-                        <p class="project-description">Smart waste management solution using IoT sensors to monitor fill levels and optimize waste collection routes.</p>
-                        <div class="project-tags">
-                            <span class="tag">IoT</span>
-                            <span class="tag">Hardware</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Restore Old Project 7 -->
-                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="700" onclick="openModal('modal-trip')">
-                    <div class="project-icon"><i class="fas fa-plane"></i></div>
-                    <div class="project-content">
-                        <h3 class="project-title">AI Trip Package Booking Website</h3>
-                        <p class="project-description">Intelligent travel booking platform with OTP verification and email updates for seamless trip planning experience.</p>
-                        <div class="project-tags">
-                            <span class="tag">AI</span>
-                            <span class="tag">Full Stack</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Restore Old Project 8 -->
-                <div class="project-card glass-card" data-aos="zoom-in" data-aos-delay="800" onclick="openModal('modal-pm')">
-                    <div class="project-icon"><i class="fas fa-tasks"></i></div>
-                    <div class="project-content">
-                        <h3 class="project-title">Project Management App</h3>
-                        <p class="project-description">Comprehensive project management application developed during internship for tracking tasks, deadlines, and collaboration.</p>
-                        <div class="project-tags">
-                            <span class="tag">React.js</span>
-                            <span class="tag">Management</span>
-                        </div>
-                    </div>
-                </div>
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label"><i class="fas fa-trophy"></i> 06 / Achievements</span>
+                <h2 class="section-title">Milestones &amp; recognition.</h2>
             </div>
 
-            <!-- GitHub Reference -->
-            <div class="github-reference text-center mt-4" style="margin-top: 3rem; text-align: center;">
-                <p>For additional projects and full source code, please visit my <a href="https://github.com/BARATHVAJ-M" target="_blank" style="color: var(--accent); text-decoration: underline;">GitHub Profile</a>.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Project Modals -->
-    <!-- Modal: SpatialOS -->
-    <div id="modal-spatialos" class="modal">
-        <div class="modal-content glass-card">
-            <span class="close-modal" onclick="closeModal('modal-spatialos')">&times;</span>
-            <h2 class="modal-title">SpatialOS</h2>
-            <p class="modal-description">SpatialOS is an advanced AR operating system built to map, augment, and interface with physical reality. Deploy digital logic and interactive micro-apps directly into physical space using our enterprise control plane, effectively turning the real world into an interface.</p>
-            <ul class="modal-details-list">
-                <li><strong>Control Plane (dashboard/):</strong> The web-based Admin Control Plane where operators construct and deploy reality. Built with Next.js 16 (App Router), Deep Space OLED Dark Mode, and a 2D-to-3D Spatial Visual Editor.</li>
-                <li><strong>The Cloud Brain (backend/):</strong> The centralized logic engine processing spatial geometry and auth. Built with NestJS (TypeScript), PostgreSQL (Prisma), and secure stateless JWT authentication.</li>
-                <li><strong>The AR Engine (user_app/):</strong> The mobile AR engine that renders the environment, built with Flutter (Dart) featuring High-performance Frame-Rate optimization.</li>
-            </ul>
-            <a href="https://github.com/BARATHVAJ-M/Spatialos" target="_blank" class="btn btn-primary modal-btn">View Repository</a>
-        </div>
-    </div>
-
-    <!-- Modal: Eunice -->
-    <div id="modal-eunice" class="modal">
-        <div class="modal-content glass-card">
-            <span class="close-modal" onclick="closeModal('modal-eunice')">&times;</span>
-            <h2 class="modal-title">Eunice - Autonomous Personal AI</h2>
-            <p class="modal-description">Eunice is a privacy-first local AI personal assistant designed to help users perform everyday tasks through voice and text. It combines local LLMs, memory, RAG, automation, and specialized agents for 150+ common tasks while keeping personal data and processing entirely within the user's own device.</p>
-            <ul class="modal-details-list">
-                <li><strong>Intelligence:</strong> Local on-device reasoning and natural language processing.</li>
-                <li><strong>Core Backend:</strong> High-performance, lightweight API running securely on Android via Termux.</li>
-                <li><strong>Memory:</strong> Persistent local memory, context storage, and conversation history using SQLite.</li>
-                <li><strong>Environment:</strong> Executes a full Linux environment natively on mobile devices.</li>
-            </ul>
-            <a href="https://github.com/BARATHVAJ-M/Eunice-Personal-AI" target="_blank" class="btn btn-primary modal-btn">View Repository</a>
-        </div>
-    </div>
-
-    <!-- Modal: FARMII -->
-    <div id="modal-farmii" class="modal">
-        <div class="modal-content glass-card">
-            <span class="close-modal" onclick="closeModal('modal-farmii')">&times;</span>
-            <h2 class="modal-title">FARMII</h2>
-            <p class="modal-description">FARMII eliminates middlemen to give farmers direct market access. Our smart hub-and-spoke platform ensures fair pricing, seamless logistics, and zero post-harvest loss. We aren't just building a supply chain; we are empowering growers and feeding India. Built for SIH 2024.</p>
-            <ul class="modal-details-list">
-                <li><strong>Frontend:</strong> Two tailored React SPAs — one for Farmers and one for Hub Managers.</li>
-                <li><strong>Backend & Database:</strong> RESTful Node.js API with 14 controllers, backed by a robust cloud-hosted MongoDB NoSQL database.</li>
-                <li><strong>Security & Location:</strong> Token auth, role-based access, rate limiting, and GPS farm location tracking with route optimization.</li>
-                <li><strong>Analytics:</strong> In-app camera verification and comprehensive dashboard charts for sales analytics.</li>
-            </ul>
-            <a href="https://github.com/BARATHVAJ-M/farmii" target="_blank" class="btn btn-primary modal-btn">View Repository</a>
-        </div>
-    </div>
-
-    <!-- Modal: HireLink -->
-    <div id="modal-hirelink" class="modal">
-        <div class="modal-content glass-card">
-            <span class="close-modal" onclick="closeModal('modal-hirelink')">&times;</span>
-            <h2 class="modal-title">HireLink</h2>
-            <p class="modal-description">An enterprise-grade, dual-sided marketplace platform connecting blue-collar workers with local employers.</p>
-            <ul class="modal-details-list">
-                <li><strong>Frontend:</strong> Built with a highly responsive Flutter Feature-First MVVM architecture.</li>
-                <li><strong>Backend:</strong> A highly scalable Node.js backend utilizing Clean Architecture and Domain-Driven Repositories.</li>
-                <li><strong>Matching Engine:</strong> Geospatial MongoDB matching ensures rapid and accurate connections based on real-time location.</li>
-            </ul>
-            <a href="https://github.com/BARATHVAJ-M/hirelink_platform-" target="_blank" class="btn btn-primary modal-btn">View Repository</a>
-        </div>
-    </div>
-
-    <!-- Modals for Old Projects -->
-    <div id="modal-bus" class="modal">
-        <div class="modal-content glass-card">
-            <span class="close-modal" onclick="closeModal('modal-bus')">&times;</span>
-            <h2 class="modal-title">Live Tracking for Government Bus</h2>
-            <p class="modal-description">A real-time bus tracking system that enables passengers to track government buses and plan their journeys efficiently using GPS mapping technology.</p>
-            <a href="https://github.com/BARATHVAJ-M" target="_blank" class="btn btn-primary modal-btn">Visit GitHub</a>
-        </div>
-    </div>
-
-    <div id="modal-iot" class="modal">
-        <div class="modal-content glass-card">
-            <span class="close-modal" onclick="closeModal('modal-iot')">&times;</span>
-            <h2 class="modal-title">IoT Smart Dustbin</h2>
-            <p class="modal-description">An intelligent waste management solution utilizing IoT sensors. It monitors fill levels automatically and helps optimize waste collection routes.</p>
-            <a href="https://github.com/BARATHVAJ-M" target="_blank" class="btn btn-primary modal-btn">Visit GitHub</a>
-        </div>
-    </div>
-
-    <div id="modal-trip" class="modal">
-        <div class="modal-content glass-card">
-            <span class="close-modal" onclick="closeModal('modal-trip')">&times;</span>
-            <h2 class="modal-title">AI Trip Package Booking Website</h2>
-            <p class="modal-description">An intelligent travel booking platform featuring OTP verification, secure authentication, and seamless email updates for trip planning.</p>
-            <a href="https://github.com/BARATHVAJ-M/TripperAI" target="_blank" class="btn btn-primary modal-btn">View Repository</a>
-        </div>
-    </div>
-
-    <div id="modal-pm" class="modal">
-        <div class="modal-content glass-card">
-            <span class="close-modal" onclick="closeModal('modal-pm')">&times;</span>
-            <h2 class="modal-title">Project Management App</h2>
-            <p class="modal-description">A comprehensive project management dashboard application developed during my internship for tracking tasks, deadlines, and team collaboration effectively.</p>
-            <a href="https://github.com/BARATHVAJ-M/team-dashboard" target="_blank" class="btn btn-primary modal-btn">View Repository</a>
-        </div>
-    </div>
-
-    <!-- Certifications Section -->
-    <section id="certifications" class="section certifications">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <span class="title-icon"><i class="fas fa-certificate"></i></span>
-                Certifications & Courses
-            </h2>
-            <div class="cert-grid-compact">
-                <div class="cert-card-small glass-card" data-aos="flip-left" data-aos-delay="100">
-                    <i class="fas fa-award cert-icon"></i>
-                    <div class="cert-info">
-                        <h4>TCS iON Career Edge</h4>
-                        <p>Professional Communication & Workplace Readiness.</p>
+            <div class="list-grid">
+                <div class="card list-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="list-icon"><i class="fas fa-code-branch"></i></div>
+                    <div>
+                        <span class="list-meta">2024 &amp; 2025</span>
+                        <h3 class="list-title">Smart India Hackathon</h3>
+                        <p class="list-desc">Participated in Smart India Hackathon 2024 and 2025 with innovative full-stack projects.</p>
                     </div>
                 </div>
-                <div class="cert-card-small glass-card" data-aos="flip-left" data-aos-delay="200">
-                    <i class="fas fa-code cert-icon"></i>
-                    <div class="cert-info">
-                        <h4>Infosys Springboard</h4>
-                        <p>Scala Programming Specialization.</p>
-                    </div>
-                </div>
-                <div class="cert-card-small glass-card" data-aos="flip-left" data-aos-delay="300">
-                    <i class="fas fa-database cert-icon"></i>
-                    <div class="cert-info">
-                        <h4>Infosys Springboard</h4>
-                        <p>Big Data 301 - Advanced Data Processing.</p>
-                    </div>
-                </div>
-                <div class="cert-card-small glass-card" data-aos="flip-left" data-aos-delay="400">
-                    <i class="fab fa-react cert-icon"></i>
-                    <div class="cert-info">
-                        <h4>AdroIT Technologies</h4>
-                        <p>React Application Development Internship Certification.</p>
-                    </div>
-                </div>
-                <div class="cert-card-small glass-card" data-aos="flip-left" data-aos-delay="500">
-                    <i class="fas fa-laptop-code cert-icon"></i>
-                    <div class="cert-info">
-                        <h4>CodeBind Technologies</h4>
-                        <p>Comprehensive Web Development Course.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Achievements Section -->
-    <section id="achievements" class="section achievements">
-        <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <span class="title-icon"><i class="fas fa-trophy"></i></span>
-                Achievements
-            </h2>
-            <div class="achievements-container">
-                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="achievement-icon hackathon"><i class="fas fa-code-branch"></i></div>
-                    <div class="achievement-content">
-                        <h3>Smart India Hackathon (2024, 2025, 2026)</h3>
-                        <p>Competed continuously with innovative national-level projects focusing on real-world impact.</p>
+                <div class="card list-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="list-icon"><i class="fas fa-medal"></i></div>
+                    <div>
+                        <span class="list-meta">Inter-College Award</span>
+                        <h3 class="list-title">2nd Place — Poster Design Competition</h3>
+                        <p class="list-desc">Secured 2nd Place in the competitive inter-college Poster Design Competition.</p>
                     </div>
                 </div>
-                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="achievement-icon winner"><i class="fas fa-medal"></i></div>
-                    <div class="achievement-content">
-                        <h3>2nd Place - Poster Design Competition</h3>
-                        <p>Recognized for exceptional creativity and visual communication in a competitive field.</p>
+
+                <div class="card list-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="list-icon"><i class="fas fa-palette"></i></div>
+                    <div>
+                        <span class="list-meta">2025 – 2026</span>
+                        <h3 class="list-title">Associate Creative Head — Rotaract Club</h3>
+                        <p class="list-desc">Led visual design campaigns and creative outreach initiatives for the Rotaract Club.</p>
                     </div>
                 </div>
-                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="300">
-                    <div class="achievement-icon internship"><i class="fab fa-ibm"></i></div>
-                    <div class="achievement-content">
-                        <h3>IBM Naan Mudhalvan Intern (Completed)</h3>
-                        <p>Successfully completed an extensive application development internship specializing in dashboard & bug module engineering.</p>
+
+                <div class="card list-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="list-icon"><i class="fas fa-hand-holding-heart"></i></div>
+                    <div>
+                        <span class="list-meta">Community Outreach</span>
+                        <h3 class="list-title">Poster Design Member — YUVA Club</h3>
+                        <p class="list-desc">Designed visually impactful posters actively driving community outreach initiatives.</p>
                     </div>
                 </div>
-                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="400">
-                    <div class="achievement-icon coding"><i class="fas fa-terminal"></i></div>
-                    <div class="achievement-content">
-                        <h3>Code Hunt & Reverse Coding</h3>
-                        <p>Demonstrated strong algorithmic and problem-solving skills at inter-college technical symposiums.</p>
-                    </div>
-                </div>
-                <div class="achievement-card glass-card" data-aos="fade-up" data-aos-delay="500">
-                    <div class="achievement-icon coordinator"><i class="fas fa-users-cog"></i></div>
-                    <div class="achievement-content">
-                        <h3>Event Coordinator - REVOITZ (2025, 2026)</h3>
-                        <p>Coordinated technical and non-technical events, ensuring smooth execution and high participation.</p>
+
+                <div class="card list-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="list-icon"><i class="fas fa-users-cog"></i></div>
+                    <div>
+                        <span class="list-meta">Symposium Leadership</span>
+                        <h3 class="list-title">Event Coordinator — REVOITZ</h3>
+                        <p class="list-desc">Coordinated technical and non-technical events at the REVOITZ Symposium, ensuring high participation.</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Club Activities Section -->
-    <section id="clubs" class="section clubs">
+    <!-- 7. Club Activities -->
+    <section id="clubs" class="section" data-bg-icons="fas fa-users,fas fa-palette,fas fa-infinity,fas fa-hand-holding-heart,fas fa-pen-nib" data-bot="creative">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <span class="title-icon"><i class="fas fa-users"></i></span>
-                Club Activities
-            </h2>
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label"><i class="fas fa-users"></i> 07 / Club Activities</span>
+                <h2 class="section-title">Community &amp; leadership.</h2>
+            </div>
+
             <div class="clubs-grid">
-                
-                <div class="club-card glass-card" data-aos="zoom-in-up" data-aos-delay="100">
-                    <div class="club-logo"><i class="fas fa-infinity"></i></div>
-                    <div class="club-info">
-                        <h3 class="club-name">INFINIX CLUB</h3>
-                        <span class="club-role">Member</span>
+                <div class="card club-card featured" data-aos="fade-up" data-aos-delay="50">
+                    <div class="card-top">
+                        <span class="status-badge">2025 – 2026</span>
+                        <i class="fas fa-rotate club-icon"></i>
                     </div>
-                    <div class="club-activities">
-                        <p>Explored technology and innovation through collaborative projects. I truly enjoyed expanding my technical horizons with peers in this community.</p>
+                    <h3 class="club-name">Rotaract Club</h3>
+                    <p class="club-role">Associate Creative Head</p>
+                    <p class="club-desc">Leading visual campaigns and designing posters for all major club initiatives.</p>
+                </div>
+
+                <div class="card club-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-top">
+                        <span class="status-badge muted">Past Member</span>
+                        <i class="fas fa-hand-holding-heart club-icon"></i>
+                    </div>
+                    <h3 class="club-name">YUVA Club</h3>
+                    <p class="club-role">Poster Design Team</p>
+                    <p class="club-desc">Created community outreach visuals that mobilized student and youth participation.</p>
+                </div>
+
+                <div class="card club-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="card-top">
+                        <span class="status-badge muted">Member</span>
+                        <i class="fas fa-infinity club-icon"></i>
+                    </div>
+                    <h3 class="club-name">INFINIX Club</h3>
+                    <p class="club-role">Tech &amp; Innovation</p>
+                    <p class="club-desc">Collaborative technical projects and peer knowledge sharing across modern stacks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Academic / Education (Placed Last) -->
+    <section id="education" class="section" data-bg-icons="fas fa-graduation-cap,fas fa-book,fas fa-university,fas fa-laptop-code,fas fa-atom" data-bot="scholar">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label"><i class="fas fa-graduation-cap"></i> 08 / Academic</span>
+                <h2 class="section-title">Education.</h2>
+            </div>
+
+            <div class="education-grid">
+                <div class="card edu-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="card-top">
+                        <span class="status-badge">Final Year</span>
+                        <span class="edu-year">2023 – 2027</span>
+                    </div>
+                    <h3 class="edu-degree">B.Tech Information Technology</h3>
+                    <p class="edu-school">Jeppiaar Engineering College, Chennai</p>
+                    <div class="edu-score">
+                        <span class="score-num">7.5</span>
+                        <span class="score-denom">/ 10</span>
+                        <span class="score-pct">CGPA</span>
                     </div>
                 </div>
 
-                <div class="club-card glass-card" data-aos="zoom-in-up" data-aos-delay="200">
-                    <div class="club-logo"><i class="fas fa-hand-holding-heart"></i></div>
-                    <div class="club-info">
-                        <h3 class="club-name">YUVA CLUB</h3>
-                        <span class="club-role">Past Member</span>
+                <div class="card edu-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-top">
+                        <span class="status-badge muted">Completed</span>
+                        <span class="edu-year">2023</span>
                     </div>
-                    <div class="club-activities">
-                        <p>Served passionately on the poster design team, visually driving community outreach initiatives. I am incredibly proud of the impact my designs had on mobilizing youth participation.</p>
-                    </div>
-                </div>
-
-                <div class="club-card glass-card featured" data-aos="zoom-in-up" data-aos-delay="300">
-                    <div class="club-badge"><i class="fas fa-star"></i></div>
-                    <div class="club-logo"><i class="fas fa-rotate"></i></div>
-                    <div class="club-info">
-                        <h3 class="club-name">ROTARACT CLUB</h3>
-                        <span class="club-role">Associate Creative Head (2025 - 2026)</span>
-                    </div>
-                    <div class="club-activities">
-                        <p>Led the creative front by designing striking posters for all major campaigns. It brings me immense joy to see my visual concepts bring people together for a good cause.</p>
+                    <h3 class="edu-degree">Higher Secondary Education (Computer Science)</h3>
+                    <p class="edu-school">Sri Sarada Vidyalaya Matric Higher Secondary School</p>
+                    <div class="edu-score">
+                        <span class="score-num">494</span>
+                        <span class="score-denom">/ 600</span>
+                        <span class="score-pct">82.33%</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section contact">
+    <!-- 9. Contact -->
+    <section id="contact" class="section" data-bg-icons="fas fa-paper-plane,fas fa-envelope,fas fa-phone,fas fa-at,fas fa-satellite-dish" data-bot="comms">
         <div class="container">
-            <h2 class="section-title" data-aos="fade-up">
-                <span class="title-icon"><i class="fas fa-address-book"></i></span>
-                Get In Touch
-            </h2>
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-label"><i class="fas fa-paper-plane"></i> 09 / Contact</span>
+                <h2 class="section-title">Let's connect.</h2>
+            </div>
+
             <div class="contact-grid">
-                <a href="tel:9363051621" class="contact-item glass-card" data-aos="fade-up" data-aos-delay="100">
-                    <i class="fas fa-phone-alt contact-icon-large"></i>
+                <a href="tel:9363051621" class="card contact-item" data-aos="fade-up" data-aos-delay="50">
+                    <i class="fas fa-phone-alt contact-icon"></i>
                     <h3>Phone</h3>
                     <p>+91 9363051621</p>
                 </a>
-                <a href="mailto:barathvaj2517@gmail.com" class="contact-item glass-card" data-aos="fade-up" data-aos-delay="200">
-                    <i class="fas fa-envelope contact-icon-large"></i>
+                <a href="mailto:barathvaj2517@gmail.com" class="card contact-item" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-envelope contact-icon"></i>
                     <h3>Email</h3>
                     <p>barathvaj2517@gmail.com</p>
                 </a>
-                <a href="https://www.linkedin.com/in/vajbarath/" target="_blank" class="contact-item glass-card" data-aos="fade-up" data-aos-delay="300">
-                    <i class="fab fa-linkedin contact-icon-large"></i>
+                <a href="https://www.linkedin.com/in/vajbarath/" target="_blank" rel="noopener noreferrer" class="card contact-item" data-aos="fade-up" data-aos-delay="150">
+                    <i class="fab fa-linkedin-in contact-icon"></i>
                     <h3>LinkedIn</h3>
-                    <p>linkedin.com/in/vajbarath/</p>
+                    <p>linkedin.com/in/vajbarath</p>
                 </a>
-                <a href="https://github.com/BARATHVAJ-M" target="_blank" class="contact-item glass-card" data-aos="fade-up" data-aos-delay="400">
-                    <i class="fab fa-github contact-icon-large"></i>
+                <a href="https://github.com/BARATHVAJ-M" target="_blank" rel="noopener noreferrer" class="card contact-item" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fab fa-github contact-icon"></i>
                     <h3>GitHub</h3>
                     <p>github.com/BARATHVAJ-M</p>
                 </a>
@@ -703,27 +667,25 @@
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-logo">
-                    <span class="logo-text">BV</span>
-                    <p>Barathvaj M</p>
-                </div>
-                <div class="footer-links">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#contact">Contact</a>
-                </div>
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="logo-text">BV</span>
+                <span class="footer-name">Barathvaj M</span>
             </div>
-            <div class="footer-bottom">
-                <p>&copy; 2024 Barathvaj M. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Academic</a>
+                <a href="#contact">Contact</a>
             </div>
+            <p class="footer-copy">&copy; 2026 Barathvaj M. All rights reserved.</p>
         </div>
     </footer>
 
     <!-- Back to Top -->
-    <a href="#" class="back-to-top" id="backToTop">
+    <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
         <i class="fas fa-arrow-up"></i>
     </a>
 
@@ -731,4 +693,5 @@
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script src="script.js"></script>
 </body>
+
 </html>
